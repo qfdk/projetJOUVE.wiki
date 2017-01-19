@@ -5,7 +5,7 @@ Générer documents avec statistiques (cf. “clothes_50.json”)
 Générer Features sur nb_clicks, in_stock_b, in_promo_b
 
 ```bash
-curl -XPUT 'http://localhost:8983/solr/corejouve/schema/feature-store' --data-binary "@/Users/kevinledy/Documents/featurejouve.json" -H 'Content-type:application/json'
+curl -XPUT 'http://localhost:8983/solr/corejouve/schema/feature-store' --data-binary "@/Users/<user>/Documents/featurejouve.json" -H 'Content-type:application/json'
 ```
 
 http://localhost:8983/solr/corejouve/select?indent=on&q=*:*&wt=json&fl=id,score,[features%20store=jouvestore]
@@ -19,7 +19,7 @@ http://localhost:8983/solr/corejouve/select?indent=on&q=*:*&wt=json&fl=id,score,
 
 Génération du Model
 
-curl -XPUT 'http://localhost:8983/solr/corejouve/schema/model-store' --data-binary "@/Users/kevinledy/Documents/jouvemodel.json" -H 'Content-type:application/json'
+curl -XPUT 'http://localhost:8983/solr/corejouve/schema/model-store' --data-binary "@/Users/<user>/Documents/jouvemodel.json" -H 'Content-type:application/json'
 
 http://localhost:8983/solr/corejouve/schema/model-store
 
