@@ -3,7 +3,7 @@ Démarche pour les tests
 Générer documents avec statistiques (cf. “clothes_50.json”)
 //Training data 
 Générer Features sur nb_clicks, in_stock_b, in_promo_b
-
+![](https://i.imgur.com/z62GFAU.png)
 ```bash
 curl -XPUT 'http://localhost:8983/solr/corejouve/schema/feature-store' --data-binary "@/Users/<user>/Documents/featurejouve.json" -H 'Content-type:application/json'
 ```
@@ -103,5 +103,4 @@ female
 female
 
 8) Refaire 3 fois la deuxième série 
-
 
